@@ -6,6 +6,9 @@ Another thing which is unpredictable for me(based on p5js coordinate system): th
 Code:
 "yi_w2_generative_art":https://editor.p5js.org/ywang114-0726/full/PJU5LlGuC
 
+Sketches:
+<img width="1344" alt="Screenshot 2024-09-19 at 17 01 05" src="https://github.com/user-attachments/assets/b96f2380-f85e-430d-b2f2-d221c96a1264">
+
 Grid of images:
 <img width="1052" alt="Screenshot 2024-09-19 at 15 16 14" src="https://github.com/user-attachments/assets/eb99d240-afd5-4f1d-b394-92e5e26348a5">
 
