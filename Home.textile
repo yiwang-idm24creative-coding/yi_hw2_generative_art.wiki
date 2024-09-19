@@ -1,0 +1,13 @@
+Idea:Create the flowers through rotation.
+In this generative art practice project, my initial idea is to create a flower starting from a center circle and a side circle- a piece of petal. One of the results is close to my initial idea which is in the second one on line two(see image attached below). It’s colorful with desired random colors and in a desired range of each group of circles moving.
+Based on current coding(after adjusting to a desired range), x += 1 is an incremental operation on the variable x, which means that the variable x increases by 1 each time the draw() function loops. rotate() is the function used to rotate a graph by rotating the entire coordinate system in radians. By calling rotate(), I  rotate the graph around the origin. At first, when I refer to the elinsterz coding, the variable x is tiny, and the moving range of the group of circles is small, and combined with the moving mouse, the pictures seem messy. I adjusted the x’s value from 0.01 to 1000, increasing the moving range and then I found the suitable values to my desired patterns and with more time the pattern looks like a kaleidoscope which is unpredictable. My next step is to try to adjust its color randomly.
+Another thing which is unpredictable for me(based on p5js coordinate system): the point where the mouse is positioned is not the point where the circle group begins to rotate. If the group rotates from the center of the canva, just need to press on the canva’s up left corner.
+
+Code:
+"yi_w2_generative_art":https://editor.p5js.org/ywang114-0726/full/PJU5LlGuC
+
+Grid of images:
+<img width="1052" alt="Screenshot 2024-09-19 at 15 16 14" src="https://github.com/user-attachments/assets/eb99d240-afd5-4f1d-b394-92e5e26348a5">
+
+reference:
+"Rotating Random Rectangle":https://editor.p5js.org/elinsterz/sketches/r2rFn1Q7V
